@@ -176,43 +176,6 @@ A full-stack reservation platform developed using:
 
 ---
 
-# 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mathumithan16&show_icons=true&theme=tokyonight&hide_border=true" alt="Mathumithan's GitHub Stats"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mathumithan16&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</p>
-
----
-
-# 🔥 GitHub Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Mathumithan16&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</p>
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mathumithan16&theme=tokyonight" alt="Contribution Graph"/>
-</p>
-
----
-
-# 🎨 My Development Philosophy
-
-✨ **Keep Learning**
-⚡ **Build Practical Projects**
-🧩 **Write Maintainable Code**
-🎯 **Solve Problems**
-🚀 **Improve Every Day**
-
----
 
 <p align="center">
   <b>Thanks for visiting my profile! 🚀</b>
